@@ -1,0 +1,5 @@
+/.agents
+/.vscode
+/sweep_test.err
+/sweep_test.out
+/__pycache__
